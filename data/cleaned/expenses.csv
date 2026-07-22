@@ -1,0 +1,301 @@
+EXP_ID,Date,Region,Department,Expense_Category,Expense_Type,Amount_GHS,Approved_By
+EXP_0001,2024-01-01,Kumasi,Admin,Utilities,Variable,6824.41,Manager A
+EXP_0002,2024-01-02,Kumasi,Admin,Marketing,Variable,13442.98,Manager A
+EXP_0003,2024-01-03,Takoradi,Sales,Logistics,Fixed,2805.65,Manager B
+EXP_0004,2024-01-04,Accra,Admin,Utilities,Variable,19101.93,Manager B
+EXP_0005,2024-01-05,Takoradi,Clinical,Marketing,Variable,17378.64,Director C
+EXP_0006,2024-01-06,Tamale,Clinical,Maintenance,Variable,11755.71,Manager A
+EXP_0007,2024-01-07,Tamale,Clinical,Salaries,Fixed,13643.74,Director C
+EXP_0008,2024-01-08,Tamale,Sales,Utilities,Variable,824.88,Manager B
+EXP_0009,2024-01-09,Kumasi,Sales,Logistics,Variable,7109.42,Manager B
+EXP_0010,2024-01-10,Kumasi,Supply Chain,Maintenance,Fixed,16015.37,Manager B
+EXP_0011,2024-01-11,Kumasi,Admin,Marketing,Fixed,2010.92,Manager A
+EXP_0012,2024-01-12,Accra,Sales,Salaries,Variable,6005.12,Manager A
+EXP_0013,2024-01-13,Takoradi,Clinical,Logistics,Fixed,11913.29,Manager B
+EXP_0014,2024-01-14,Kumasi,Clinical,Marketing,Variable,5500.05,Director C
+EXP_0015,2024-01-15,Takoradi,Sales,Marketing,Fixed,18712.57,Director C
+EXP_0016,2024-01-16,Takoradi,Sales,Utilities,Fixed,3055.64,Manager B
+EXP_0017,2024-01-17,Takoradi,Sales,Utilities,Variable,16049.19,Director C
+EXP_0018,2024-01-18,Accra,Supply Chain,Logistics,Variable,10405.0,Manager B
+EXP_0019,2024-01-19,Accra,Clinical,Marketing,Variable,15131.45,Director C
+EXP_0020,2024-01-20,Tamale,Supply Chain,Utilities,Fixed,6558.95,Manager B
+EXP_0021,2024-01-21,Tamale,Supply Chain,Salaries,Variable,10532.55,Director C
+EXP_0022,2024-01-22,Takoradi,Unknown,Salaries,Variable,17208.29,Manager A
+EXP_0023,2024-01-23,Tamale,Clinical,Marketing,Variable,9604.12,Manager B
+EXP_0024,2024-01-24,Takoradi,Clinical,Utilities,Variable,7514.54,Manager B
+EXP_0025,2024-01-25,Accra,Sales,Logistics,Variable,10955.03,Director C
+EXP_0026,2024-01-26,Accra,Sales,Logistics,Fixed,14488.57,Manager B
+EXP_0027,2024-01-27,Accra,Admin,Logistics,Variable,9149.49,Manager B
+EXP_0028,2024-01-28,Kumasi,Supply Chain,Salaries,Variable,4115.47,Manager B
+EXP_0029,2024-01-29,Takoradi,Sales,Utilities,Fixed,6251.44,Manager A
+EXP_0030,2024-01-30,Accra,Sales,Utilities,Variable,9771.54,Manager A
+EXP_0031,2024-01-31,Takoradi,Clinical,Salaries,Variable,15260.09,Director C
+EXP_0032,2024-02-01,Tamale,Clinical,Logistics,Variable,13937.86,Manager A
+EXP_0033,2024-02-02,Tamale,Sales,Logistics,Variable,17341.0,Director C
+EXP_0034,2024-02-03,Accra,Clinical,Marketing,Variable,19937.78,Manager A
+EXP_0035,2024-02-04,Takoradi,Admin,Maintenance,Fixed,17391.43,Director C
+EXP_0036,2024-02-05,Accra,Sales,Utilities,Fixed,10737.89,Manager A
+EXP_0037,2024-02-06,Tamale,Clinical,Utilities,Fixed,1093.11,Manager A
+EXP_0038,2024-02-07,Accra,Admin,Utilities,Variable,14674.1,Director C
+EXP_0039,2024-02-08,Takoradi,Clinical,Maintenance,Fixed,17543.27,Manager B
+EXP_0040,2024-02-09,Tamale,Clinical,Marketing,Variable,4803.9,Manager B
+EXP_0041,2024-02-10,Kumasi,Clinical,Maintenance,Variable,3589.74,Manager A
+EXP_0042,2024-02-11,Tamale,Sales,Logistics,Variable,1713.0,Director C
+EXP_0043,2024-02-12,Kumasi,Supply Chain,Logistics,Fixed,16542.71,Manager B
+EXP_0044,2024-02-13,Accra,Clinical,Utilities,Fixed,6571.95,Director C
+EXP_0045,2024-02-14,Accra,Admin,Salaries,Fixed,8333.09,Manager B
+EXP_0046,2024-02-15,Takoradi,Sales,Utilities,Variable,10303.63,Director C
+EXP_0047,2024-02-16,Kumasi,Sales,Salaries,Fixed,16869.34,Manager A
+EXP_0048,2024-02-17,Accra,Admin,Maintenance,Variable,13191.25,Director C
+EXP_0049,2024-02-18,Kumasi,Clinical,Logistics,Fixed,12493.76,Manager B
+EXP_0050,2024-02-19,Accra,Supply Chain,Salaries,Fixed,3925.61,Manager A
+EXP_0051,2024-02-20,Tamale,Clinical,Maintenance,Variable,10507.2,Director C
+EXP_0052,2024-02-21,Accra,Admin,Logistics,Variable,14449.93,Manager B
+EXP_0053,2024-02-22,Takoradi,Sales,Salaries,Fixed,19478.59,Manager A
+EXP_0054,2024-02-23,Tamale,Supply Chain,Utilities,Fixed,4427.42,Director C
+EXP_0055,2024-02-24,Takoradi,Sales,Utilities,Fixed,686.1,Manager B
+EXP_0056,2024-02-25,Tamale,Admin,Utilities,Variable,6927.92,Director C
+EXP_0057,2024-02-26,Kumasi,Clinical,Maintenance,Variable,7829.12,Director C
+EXP_0058,2024-02-27,Takoradi,Supply Chain,Utilities,Fixed,16500.62,Manager A
+EXP_0059,2024-02-28,Accra,Sales,Marketing,Fixed,639.27,Manager A
+EXP_0060,2024-02-29,Kumasi,Sales,Logistics,Variable,9406.25,Manager B
+EXP_0061,2024-03-01,Accra,Sales,Maintenance,Fixed,6920.0,Manager A
+EXP_0062,2024-03-02,Tamale,Clinical,Utilities,Variable,1523.39,Manager B
+EXP_0063,2024-03-03,Tamale,Supply Chain,Logistics,Variable,9279.61,Director C
+EXP_0064,2024-03-04,Accra,Clinical,Salaries,Variable,5467.6,Director C
+EXP_0065,2024-03-05,Accra,Unknown,Utilities,Variable,7361.75,Manager B
+EXP_0066,2024-03-06,Kumasi,Clinical,Logistics,Variable,14259.5,Director C
+EXP_0067,2024-03-07,Accra,Admin,Marketing,Variable,10670.24,Manager A
+EXP_0068,2024-03-08,Takoradi,Unknown,Salaries,Fixed,2930.62,Director C
+EXP_0069,2024-03-09,Takoradi,Admin,Marketing,Variable,19247.58,Manager A
+EXP_0070,2024-03-10,Accra,Supply Chain,Logistics,Variable,12900.26,Manager B
+EXP_0071,2024-03-11,Takoradi,Clinical,Marketing,Fixed,15434.43,Manager B
+EXP_0072,2024-03-12,Accra,Clinical,Logistics,Variable,2044.66,Director C
+EXP_0073,2024-03-13,Kumasi,Admin,Logistics,Fixed,1417.64,Director C
+EXP_0074,2024-03-14,Takoradi,Clinical,Marketing,Variable,879.24,Manager A
+EXP_0075,2024-03-15,Takoradi,Clinical,Logistics,Fixed,4181.48,Manager A
+EXP_0076,2024-03-16,Accra,Sales,Utilities,Fixed,8580.96,Director C
+EXP_0077,2024-03-17,Takoradi,Clinical,Logistics,Variable,18748.61,Director C
+EXP_0078,2024-03-18,Tamale,Sales,Maintenance,Variable,9412.66,Manager B
+EXP_0079,2024-03-19,Kumasi,Clinical,Logistics,Variable,6159.97,Manager B
+EXP_0080,2024-03-20,Kumasi,Supply Chain,Maintenance,Variable,14431.96,Manager B
+EXP_0081,2024-03-21,Takoradi,Admin,Logistics,Fixed,2575.03,Director C
+EXP_0082,2024-03-22,Takoradi,Sales,Logistics,Fixed,11833.7,Director C
+EXP_0083,2024-03-23,Tamale,Unknown,Marketing,Fixed,5173.09,Director C
+EXP_0084,2024-03-24,Tamale,Sales,Utilities,Variable,14735.03,Manager B
+EXP_0085,2024-03-25,Takoradi,Sales,Utilities,Fixed,10919.15,Director C
+EXP_0086,2024-03-26,Takoradi,Sales,Salaries,Variable,5721.95,Manager A
+EXP_0087,2024-03-27,Tamale,Supply Chain,Marketing,Variable,16446.08,Director C
+EXP_0088,2024-03-28,Accra,Clinical,Marketing,Fixed,4124.81,Director C
+EXP_0089,2024-03-29,Tamale,Sales,Utilities,Variable,766.4,Director C
+EXP_0090,2024-03-30,Accra,Supply Chain,Marketing,Fixed,10004.42,Director C
+EXP_0091,2024-03-31,Kumasi,Sales,Utilities,Variable,18934.75,Director C
+EXP_0092,2024-04-01,Kumasi,Clinical,Marketing,Fixed,1616.12,Manager A
+EXP_0093,2024-04-02,Tamale,Sales,Logistics,Variable,18654.47,Manager A
+EXP_0094,2024-04-03,Accra,Supply Chain,Utilities,Fixed,1484.89,Director C
+EXP_0095,2024-04-04,Tamale,Clinical,Utilities,Fixed,11172.44,Manager B
+EXP_0096,2024-04-05,Tamale,Supply Chain,Maintenance,Variable,17863.6,Director C
+EXP_0097,2024-04-06,Accra,Clinical,Marketing,Variable,5623.06,Director C
+EXP_0098,2024-04-07,Tamale,Clinical,Marketing,Fixed,9708.85,Director C
+EXP_0099,2024-04-08,Kumasi,Admin,Utilities,Variable,6824.41,Manager B
+EXP_0100,2024-04-09,Takoradi,Admin,Logistics,Variable,19066.81,Manager B
+EXP_0101,2024-04-10,Takoradi,Admin,Logistics,Variable,16561.09,Manager B
+EXP_0102,2024-04-11,Tamale,Clinical,Logistics,Fixed,14325.53,Manager A
+EXP_0103,2024-04-12,Accra,Sales,Marketing,Fixed,11958.73,Manager B
+EXP_0104,2024-04-13,Accra,Supply Chain,Maintenance,Variable,16501.54,Manager A
+EXP_0105,2024-04-14,Kumasi,Supply Chain,Utilities,Variable,8149.21,Manager A
+EXP_0106,2024-04-15,Accra,Supply Chain,Salaries,Fixed,9227.26,Manager B
+EXP_0107,2024-04-16,Accra,Unknown,Maintenance,Variable,14735.03,Manager B
+EXP_0108,2024-04-17,Kumasi,Clinical,Salaries,Fixed,7476.22,Manager B
+EXP_0109,2024-04-18,Tamale,Unknown,Maintenance,Variable,1746.07,Manager A
+EXP_0110,2024-04-19,Takoradi,Sales,Logistics,Variable,1949.52,Director C
+EXP_0111,2024-04-20,Kumasi,Clinical,Marketing,Variable,2749.57,Manager B
+EXP_0112,2024-04-21,Tamale,Supply Chain,Salaries,Fixed,2575.03,Manager B
+EXP_0113,2024-04-22,Kumasi,Admin,Maintenance,Fixed,2575.03,Manager B
+EXP_0114,2024-04-23,Tamale,Admin,Marketing,Fixed,11833.7,Manager A
+EXP_0115,2024-04-24,Kumasi,Sales,Salaries,Fixed,5173.09,Manager A
+EXP_0116,2024-04-25,Tamale,Sales,Utilities,Variable,14735.03,Director C
+EXP_0117,2024-04-26,Kumasi,Admin,Maintenance,Variable,11833.7,Manager B
+EXP_0118,2024-04-27,Tamale,Sales,Utilities,Fixed,2575.03,Manager A
+EXP_0119,2024-04-28,Kumasi,Supply Chain,Logistics,Variable,11833.7,Director C
+EXP_0120,2024-04-29,Takoradi,Sales,Utilities,Variable,5173.09,Manager B
+EXP_0121,2024-04-30,Takoradi,Sales,Utilities,Fixed,14735.03,Manager A
+EXP_0122,2024-05-01,Accra,Admin,Maintenance,Variable,10919.15,Manager B
+EXP_0123,2024-05-02,Tamale,Admin,Logistics,Variable,5721.95,Manager B
+EXP_0124,2024-05-03,Kumasi,Clinical,Utilities,Fixed,16446.08,Manager A
+EXP_0125,2024-05-04,Tamale,Clinical,Marketing,Variable,4124.81,Manager A
+EXP_0126,2024-05-05,Takoradi,Admin,Salaries,Variable,766.4,Manager A
+EXP_0127,2024-05-06,Tamale,Sales,Utilities,Variable,10915.72,Manager B
+EXP_0128,2024-05-07,Kumasi,Unknown,Logistics,Fixed,13922.6,Manager B
+EXP_0129,2024-05-08,Tamale,Clinical,Utilities,Fixed,15099.62,Director C
+EXP_0130,2024-05-09,Kumasi,Clinical,Salaries,Variable,4656.27,Manager B
+EXP_0131,2024-05-10,Takoradi,Clinical,Logistics,Variable,17409.96,Manager A
+EXP_0132,2024-05-11,Takoradi,Supply Chain,Maintenance,Variable,5173.09,Manager B
+EXP_0133,2024-05-12,Takoradi,Supply Chain,Logistics,Fixed,2575.03,Director C
+EXP_0134,2024-05-13,Accra,Clinical,Maintenance,Fixed,11833.7,Director C
+EXP_0135,2024-05-14,Takoradi,Sales,Logistics,Fixed,5173.09,Manager A
+EXP_0136,2024-05-15,Tamale,Clinical,Salaries,Variable,14735.03,Manager A
+EXP_0137,2024-05-16,Accra,Supply Chain,Salaries,Variable,10919.15,Director C
+EXP_0138,2024-05-17,Takoradi,Sales,Logistics,Variable,5721.95,Director C
+EXP_0139,2024-05-18,Tamale,Supply Chain,Utilities,Variable,16446.08,Director C
+EXP_0140,2024-05-19,Tamale,Sales,Salaries,Variable,4124.81,Manager A
+EXP_0141,2024-05-20,Tamale,Supply Chain,Maintenance,Fixed,766.4,Director C
+EXP_0142,2024-05-21,Kumasi,Sales,Maintenance,Variable,2523.25,Director C
+EXP_0143,2024-05-22,Accra,Sales,Marketing,Variable,6260.73,Manager A
+EXP_0144,2024-05-23,Tamale,Sales,Maintenance,Variable,2265.91,Manager B
+EXP_0145,2024-05-24,Kumasi,Sales,Marketing,Fixed,13526.06,Manager B
+EXP_0146,2024-05-25,Takoradi,Admin,Logistics,Variable,3099.87,Director C
+EXP_0147,2024-05-26,Tamale,Supply Chain,Logistics,Fixed,17111.0,Manager B
+EXP_0148,2024-05-27,Kumasi,Supply Chain,Logistics,Fixed,16435.23,Manager B
+EXP_0149,2024-05-28,Tamale,Admin,Utilities,Fixed,766.4,Manager B
+EXP_0150,2024-05-29,Accra,Sales,Utilities,Fixed,17966.66,Manager B
+EXP_0151,2024-05-30,Accra,Sales,Marketing,Fixed,1064.41,Director C
+EXP_0152,2024-05-31,Takoradi,Supply Chain,Maintenance,Variable,5173.09,Manager B
+EXP_0153,2024-06-01,Tamale,Admin,Maintenance,Variable,1131.59,Manager B
+EXP_0154,2024-06-02,Kumasi,Sales,Logistics,Fixed,7048.95,Manager A
+EXP_0155,2024-06-03,Takoradi,Sales,Salaries,Fixed,10520.4,Director C
+EXP_0156,2024-06-04,Tamale,Sales,Utilities,Fixed,16034.57,Manager A
+EXP_0157,2024-06-05,Takoradi,Clinical,Utilities,Variable,7090.64,Manager A
+EXP_0158,2024-06-06,Kumasi,Admin,Logistics,Variable,14257.06,Director C
+EXP_0159,2024-06-07,Takoradi,Sales,Utilities,Fixed,4156.34,Manager B
+EXP_0160,2024-06-08,Takoradi,Clinical,Logistics,Variable,15136.67,Manager A
+EXP_0161,2024-06-09,Takoradi,Admin,Marketing,Variable,5101.93,Director C
+EXP_0162,2024-06-10,Tamale,Sales,Maintenance,Fixed,3299.12,Manager B
+EXP_0163,2024-06-11,Kumasi,Supply Chain,Salaries,Fixed,4115.47,Director C
+EXP_0164,2024-06-12,Accra,Unknown,Maintenance,Variable,14735.03,Manager A
+EXP_0165,2024-06-13,Tamale,Clinical,Maintenance,Variable,2575.03,Manager B
+EXP_0166,2024-06-14,Accra,Sales,Marketing,Variable,11833.7,Manager B
+EXP_0167,2024-06-15,Accra,Sales,Utilities,Fixed,5173.09,Director C
+EXP_0168,2024-06-16,Tamale,Clinical,Salaries,Fixed,14735.03,Manager B
+EXP_0169,2024-06-17,Tamale,Supply Chain,Utilities,Fixed,10919.15,Manager A
+EXP_0170,2024-06-18,Kumasi,Supply Chain,Maintenance,Variable,5721.95,Manager A
+EXP_0171,2024-06-19,Kumasi,Admin,Logistics,Variable,16446.08,Manager A
+EXP_0172,2024-06-20,Takoradi,Sales,Maintenance,Fixed,4124.81,Director C
+EXP_0173,2024-06-21,Accra,Supply Chain,Utilities,Variable,766.4,Manager B
+EXP_0174,2024-06-22,Kumasi,Admin,Maintenance,Fixed,13369.87,Manager B
+EXP_0175,2024-06-23,Takoradi,Supply Chain,Logistics,Variable,8080.98,Manager B
+EXP_0176,2024-06-24,Kumasi,Sales,Marketing,Fixed,3062.54,Manager A
+EXP_0177,2024-06-25,Tamale,Admin,Utilities,Variable,5618.46,Manager B
+EXP_0178,2024-06-26,Kumasi,Admin,Maintenance,Variable,11833.7,Manager A
+EXP_0179,2024-06-27,Accra,Admin,Utilities,Fixed,14504.27,Manager B
+EXP_0180,2024-06-28,Kumasi,Supply Chain,Marketing,Fixed,2926.23,Manager A
+EXP_0181,2024-06-29,Accra,Unknown,Maintenance,Fixed,12192.15,Manager B
+EXP_0182,2024-06-30,Tamale,Admin,Maintenance,Fixed,11231.85,Director C
+EXP_0183,2024-07-01,Accra,Clinical,Utilities,Fixed,10522.13,Director C
+EXP_0184,2024-07-02,Kumasi,Sales,Utilities,Variable,13957.4,Manager A
+EXP_0185,2024-07-03,Takoradi,Clinical,Logistics,Fixed,16830.27,Manager A
+EXP_0186,2024-07-04,Tamale,Clinical,Marketing,Fixed,6798.3,Manager B
+EXP_0187,2024-07-05,Kumasi,Admin,Logistics,Fixed,17835.74,Manager B
+EXP_0188,2024-07-06,Tamale,Admin,Maintenance,Fixed,10919.15,Director C
+EXP_0189,2024-07-07,Tamale,Supply Chain,Utilities,Fixed,2575.03,Manager B
+EXP_0190,2024-07-08,Kumasi,Supply Chain,Maintenance,Variable,11833.7,Manager A
+EXP_0191,2024-07-09,Kumasi,Supply Chain,Maintenance,Fixed,5173.09,Manager A
+EXP_0192,2024-07-10,Takoradi,Sales,Salaries,Fixed,14735.03,Manager A
+EXP_0193,2024-07-11,Tamale,Supply Chain,Salaries,Fixed,10919.15,Manager A
+EXP_0194,2024-07-12,Tamale,Clinical,Maintenance,Variable,5721.95,Manager A
+EXP_0195,2024-07-13,Kumasi,Supply Chain,Utilities,Variable,16446.08,Director C
+EXP_0196,2024-07-14,Accra,Admin,Maintenance,Fixed,4124.81,Director C
+EXP_0197,2024-07-15,Kumasi,Supply Chain,Salaries,Fixed,766.4,Manager A
+EXP_0198,2024-07-16,Tamale,Sales,Utilities,Variable,18996.15,Manager B
+EXP_0199,2024-07-17,Kumasi,Sales,Maintenance,Variable,14367.62,Manager A
+EXP_0200,2024-07-18,Takoradi,Clinical,Marketing,Variable,632.53,Director C
+EXP_0201,2024-07-19,Accra,Sales,Marketing,Fixed,15395.2,Manager A
+EXP_0202,2024-07-20,Kumasi,Supply Chain,Maintenance,Fixed,10524.6,Director C
+EXP_0203,2024-07-21,Takoradi,Admin,Utilities,Variable,15697.62,Director C
+EXP_0204,2024-07-22,Tamale,Sales,Maintenance,Fixed,10688.69,Manager A
+EXP_0205,2024-07-23,Kumasi,Clinical,Maintenance,Variable,12999.98,Manager A
+EXP_0206,2024-07-24,Tamale,Supply Chain,Salaries,Variable,15833.47,Manager B
+EXP_0207,2024-07-25,Takoradi,Clinical,Marketing,Variable,8399.61,Director C
+EXP_0208,2024-07-26,Tamale,Sales,Salaries,Fixed,552.81,Manager B
+EXP_0209,2024-07-27,Takoradi,Sales,Salaries,Variable,17073.96,Manager A
+EXP_0210,2024-07-28,Takoradi,Clinical,Maintenance,Variable,7927.36,Director C
+EXP_0211,2024-07-29,Takoradi,Supply Chain,Salaries,Fixed,10172.83,Manager B
+EXP_0212,2024-07-30,Kumasi,Sales,Marketing,Variable,651.45,Manager B
+EXP_0213,2024-07-31,Tamale,Admin,Salaries,Fixed,10095.79,Manager B
+EXP_0214,2024-08-01,Tamale,Sales,Marketing,Variable,19736.5,Manager A
+EXP_0215,2024-08-02,Accra,Supply Chain,Salaries,Fixed,5926.22,Manager A
+EXP_0216,2024-08-03,Accra,Unknown,Marketing,Variable,8210.66,Manager A
+EXP_0217,2024-08-04,Accra,Clinical,Salaries,Variable,5721.95,Director C
+EXP_0218,2024-08-05,Accra,Sales,Salaries,Variable,2575.03,Manager A
+EXP_0219,2024-08-06,Tamale,Sales,Utilities,Variable,11833.7,Director C
+EXP_0220,2024-08-07,Takoradi,Supply Chain,Marketing,Variable,5173.09,Manager B
+EXP_0221,2024-08-08,Takoradi,Clinical,Marketing,Fixed,14735.03,Manager B
+EXP_0222,2024-08-09,Kumasi,Supply Chain,Marketing,Fixed,10919.15,Manager A
+EXP_0223,2024-08-10,Takoradi,Sales,Logistics,Variable,5721.95,Manager B
+EXP_0224,2024-08-11,Tamale,Admin,Salaries,Variable,16446.08,Manager A
+EXP_0225,2024-08-12,Tamale,Sales,Marketing,Variable,4124.81,Director C
+EXP_0226,2024-08-13,Tamale,Supply Chain,Logistics,Fixed,766.4,Manager B
+EXP_0227,2024-08-14,Kumasi,Admin,Utilities,Fixed,5452.7,Manager A
+EXP_0228,2024-08-15,Accra,Supply Chain,Marketing,Variable,17615.0,Manager B
+EXP_0229,2024-08-16,Takoradi,Supply Chain,Marketing,Fixed,2246.54,Manager B
+EXP_0230,2024-08-17,Tamale,Clinical,Logistics,Variable,14449.6,Manager A
+EXP_0231,2024-08-18,Tamale,Admin,Salaries,Variable,5787.27,Manager B
+EXP_0232,2024-08-19,Accra,Sales,Utilities,Variable,15326.4,Manager B
+EXP_0233,2024-08-20,Tamale,Supply Chain,Marketing,Fixed,14587.02,Manager B
+EXP_0234,2024-08-21,Takoradi,Sales,Salaries,Variable,644.14,Manager B
+EXP_0235,2024-08-22,Kumasi,Clinical,Utilities,Variable,10428.14,Director C
+EXP_0236,2024-08-23,Tamale,Clinical,Maintenance,Variable,3216.73,Manager B
+EXP_0237,2024-08-24,Takoradi,Admin,Maintenance,Fixed,17391.43,Manager B
+EXP_0238,2024-08-25,Tamale,Clinical,Utilities,Fixed,17495.92,Manager A
+EXP_0239,2024-08-26,Accra,Clinical,Logistics,Fixed,8657.74,Director C
+EXP_0240,2024-08-27,Tamale,Sales,Utilities,Variable,9165.71,Manager A
+EXP_0241,2024-08-28,Tamale,Clinical,Utilities,Fixed,6414.02,Manager A
+EXP_0242,2024-08-29,Kumasi,Clinical,Logistics,Variable,14473.82,Manager A
+EXP_0243,2024-08-30,Accra,Supply Chain,Logistics,Fixed,7493.9,Director C
+EXP_0244,2024-08-31,Accra,Clinical,Salaries,Variable,5721.95,Manager A
+EXP_0245,2024-09-01,Kumasi,Supply Chain,Salaries,Fixed,8928.51,Manager A
+EXP_0246,2024-09-02,Tamale,Clinical,Logistics,Variable,2284.01,Manager A
+EXP_0247,2024-09-03,Takoradi,Clinical,Maintenance,Fixed,15058.76,Manager B
+EXP_0248,2024-09-04,Accra,Admin,Maintenance,Fixed,745.63,Manager A
+EXP_0249,2024-09-05,Accra,Admin,Utilities,Fixed,13067.46,Director C
+EXP_0250,2024-09-06,Tamale,Supply Chain,Marketing,Variable,4065.86,Director C
+EXP_0251,2024-09-07,Tamale,Clinical,Utilities,Fixed,5031.88,Manager B
+EXP_0252,2024-09-08,Accra,Sales,Utilities,Fixed,12894.82,Director C
+EXP_0253,2024-09-09,Tamale,Admin,Marketing,Fixed,19862.4,Director C
+EXP_0254,2024-09-10,Takoradi,Sales,Logistics,Fixed,15665.49,Manager B
+EXP_0255,2024-09-11,Accra,Admin,Maintenance,Variable,4903.87,Manager A
+EXP_0256,2024-09-12,Takoradi,Admin,Utilities,Fixed,3932.48,Manager B
+EXP_0257,2024-09-13,Takoradi,Clinical,Marketing,Variable,17391.54,Manager A
+EXP_0258,2024-09-14,Tamale,Admin,Salaries,Variable,9161.59,Manager A
+EXP_0259,2024-09-15,Takoradi,Sales,Utilities,Variable,3172.53,Director C
+EXP_0260,2024-09-16,Tamale,Admin,Maintenance,Variable,17313.12,Manager B
+EXP_0261,2024-09-17,Kumasi,Supply Chain,Logistics,Fixed,16413.8,Director C
+EXP_0262,2024-09-18,Tamale,Clinical,Utilities,Variable,19686.17,Director C
+EXP_0263,2024-09-19,Takoradi,Clinical,Utilities,Variable,18240.0,Manager A
+EXP_0264,2024-09-20,Kumasi,Supply Chain,Marketing,Variable,17109.91,Director C
+EXP_0265,2024-09-21,Tamale,Supply Chain,Salaries,Variable,1525.2,Manager B
+EXP_0266,2024-09-22,Takoradi,Supply Chain,Salaries,Fixed,2536.1,Director C
+EXP_0267,2024-09-23,Accra,Admin,Logistics,Fixed,11595.17,Director C
+EXP_0268,2024-09-24,Accra,Clinical,Maintenance,Variable,10863.85,Manager A
+EXP_0269,2024-09-25,Tamale,Supply Chain,Logistics,Variable,9430.28,Manager B
+EXP_0270,2024-09-26,Tamale,Admin,Utilities,Variable,8237.39,Director C
+EXP_0271,2024-09-27,Accra,Supply Chain,Utilities,Fixed,8908.6,Manager A
+EXP_0272,2024-09-28,Takoradi,Sales,Salaries,Fixed,11601.31,Director C
+EXP_0273,2024-09-29,Takoradi,Sales,Maintenance,Fixed,540.49,Manager B
+EXP_0274,2024-09-30,Takoradi,Clinical,Marketing,Fixed,5583.82,Director C
+EXP_0275,2024-10-01,Tamale,Admin,Maintenance,Fixed,10606.45,Director C
+EXP_0276,2024-10-02,Kumasi,Sales,Utilities,Variable,16446.08,Manager A
+EXP_0277,2024-10-03,Kumasi,Sales,Marketing,Fixed,2575.03,Director C
+EXP_0278,2024-10-04,Kumasi,Admin,Maintenance,Fixed,11833.7,Manager A
+EXP_0279,2024-10-05,Kumasi,Supply Chain,Maintenance,Variable,5173.09,Manager B
+EXP_0280,2024-10-06,Kumasi,Admin,Marketing,Fixed,14735.03,Director C
+EXP_0281,2024-10-07,Tamale,Supply Chain,Utilities,Fixed,10919.15,Manager B
+EXP_0282,2024-10-08,Tamale,Sales,Maintenance,Fixed,5721.95,Manager B
+EXP_0283,2024-10-09,Kumasi,Sales,Marketing,Variable,16446.08,Director C
+EXP_0284,2024-10-10,Tamale,Sales,Utilities,Fixed,4124.81,Manager A
+EXP_0285,2024-10-11,Tamale,Clinical,Marketing,Variable,766.4,Manager B
+EXP_0286,2024-10-12,Kumasi,Clinical,Marketing,Variable,4124.81,Manager B
+EXP_0287,2024-10-13,Takoradi,Clinical,Maintenance,Fixed,2575.03,Director C
+EXP_0288,2024-10-14,Tamale,Admin,Utilities,Fixed,766.4,Director C
+EXP_0289,2024-10-15,Takoradi,Sales,Maintenance,Fixed,2575.03,Director C
+EXP_0290,2024-10-16,Tamale,Sales,Logistics,Fixed,11833.7,Director C
+EXP_0291,2024-10-17,Tamale,Admin,Logistics,Variable,5173.09,Director C
+EXP_0292,2024-10-18,Kumasi,Clinical,Utilities,Fixed,14735.03,Director C
+EXP_0293,2024-10-19,Tamale,Admin,Marketing,Variable,10919.15,Manager A
+EXP_0294,2024-10-20,Accra,Clinical,Maintenance,Variable,5721.95,Manager B
+EXP_0295,2024-10-21,Accra,Sales,Maintenance,Variable,16446.08,Manager A
+EXP_0296,2024-10-22,Kumasi,Supply Chain,Utilities,Variable,4124.81,Manager A
+EXP_0297,2024-10-23,Takoradi,Clinical,Utilities,Variable,766.4,Director C
+EXP_0298,2024-10-24,Takoradi,Sales,Logistics,Fixed,9053.66,Manager B
+EXP_0299,2024-10-25,Takoradi,Sales,Salaries,Variable,1255.76,Manager A
+EXP_0300,2024-10-26,Accra,Supply Chain,Utilities,Variable,10241.19,Director C

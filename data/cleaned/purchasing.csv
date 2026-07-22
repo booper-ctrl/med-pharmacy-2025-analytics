@@ -1,0 +1,301 @@
+PUR_ID,Date,Supplier,Medicine,Quantity_Purchased,Purchase_Price_Per_Unit,Delivery_Days,Region,Total_Purchase_Cost
+PUR_0001,2024-01-01,Supplier A,Insulin,135.0,77.26,3,Kumasi,10430.1
+PUR_0002,2024-01-02,Supplier B,Paracetamol,463.0,58.28,3,Takoradi,26983.64
+PUR_0003,2024-01-03,Supplier B,Ibuprofen,102.0,79.43,1,Takoradi,8101.860000000001
+PUR_0004,2024-01-04,Supplier A,Ibuprofen,396.99999999999994,56.77,3,Accra,22537.69
+PUR_0005,2024-01-05,Supplier B,Amoxicillin,404.0,25.62,12,Takoradi,10350.48
+PUR_0006,2024-01-06,Supplier B,Paracetamol,284.0,54.75,12,Takoradi,15549.0
+PUR_0007,2024-01-07,Supplier B,Cough Syrup,496.0,57.07,12,Kumasi,28306.72
+PUR_0008,2024-01-08,Supplier A,Cough Syrup,316.0,31.62,13,Takoradi,9991.92
+PUR_0009,2024-01-09,Supplier C,Vitamin C,336.0,4.36,11,Kumasi,1464.96
+PUR_0010,2024-01-10,Supplier C,Ibuprofen,482.0,57.15,1,Takoradi,27546.3
+PUR_0011,2024-01-11,Supplier C,Ibuprofen,149.0,4.67,8,Takoradi,695.83
+PUR_0012,2024-01-12,Supplier A,Paracetamol,136.0,51.6,1,Tamale,7017.6
+PUR_0013,2024-01-13,Supplier B,Insulin,452.0,15.6,5,Takoradi,7051.2
+PUR_0014,2024-01-14,Supplier B,Cough Syrup,445.0,46.55,9,Kumasi,20714.75
+PUR_0015,2024-01-15,Supplier A,Vitamin C,64.0,41.8,7,Kumasi,2675.2
+PUR_0016,2024-01-16,Supplier A,Paracetamol,464.0,4.04,4,Accra,1874.56
+PUR_0017,2024-01-17,Supplier C,Ibuprofen,476.0,30.94,11,Accra,14727.44
+PUR_0018,2024-01-18,Supplier C,Cough Syrup,150.0,49.28,9,Tamale,7392.0
+PUR_0019,2024-01-19,Supplier A,Vitamin C,214.0,68.34,9,Kumasi,14624.76
+PUR_0020,2024-01-20,Supplier C,Amoxicillin,78.0,71.43,2,Kumasi,5571.540000000001
+PUR_0021,2024-01-21,Supplier B,Cough Syrup,163.0,40.26,10,Kumasi,6562.38
+PUR_0022,2024-01-22,Supplier A,Vitamin C,156.0,59.09,10,Tamale,9218.04
+PUR_0023,2024-01-23,Supplier A,Paracetamol,459.0,27.37,11,Kumasi,12562.83
+PUR_0024,2024-01-24,Supplier B,Amoxicillin,413.0,29.35,12,Accra,12121.55
+PUR_0025,2024-01-25,Supplier B,Vitamin C,179.0,17.97,6,Tamale,3216.63
+PUR_0026,2024-01-26,Supplier B,Vitamin C,133.0,46.27,4,Accra,6153.910000000001
+PUR_0027,2024-01-27,Supplier C,Ibuprofen,320.0,27.22,8,Accra,8710.4
+PUR_0028,2024-01-28,Supplier A,Insulin,293.0,9.5,12,Tamale,2783.5
+PUR_0029,2024-01-29,Supplier C,Cough Syrup,437.0,55.75,11,Takoradi,24362.75
+PUR_0030,2024-01-30,Supplier B,Ibuprofen,263.0,57.5,7,Takoradi,15122.5
+PUR_0031,2024-01-31,Supplier C,Amoxicillin,355.0,30.72,7,Accra,10905.6
+PUR_0032,2024-02-01,Supplier B,Insulin,215.0,8.91,11,Takoradi,1915.65
+PUR_0033,2024-02-02,Supplier C,Vitamin C,328.0,35.82,10,Kumasi,11748.96
+PUR_0034,2024-02-03,Supplier C,Ibuprofen,108.0,37.06,9,Tamale,4002.48
+PUR_0035,2024-02-04,Supplier B,Insulin,139.0,54.49,13,Accra,7574.110000000001
+PUR_0036,2024-02-05,Supplier C,Cough Syrup,420.0,27.29,5,Kumasi,11461.8
+PUR_0037,2024-02-06,Supplier A,Amoxicillin,380.0,55.56,6,Takoradi,21112.8
+PUR_0038,2024-02-07,Supplier C,Paracetamol,461.0,70.1,1,Kumasi,32316.1
+PUR_0039,2024-02-08,Supplier A,Ibuprofen,243.0,21.29,6,Takoradi,5173.469999999999
+PUR_0040,2024-02-09,Supplier A,Amoxicillin,172.0,78.38,2,Accra,13481.36
+PUR_0041,2024-02-10,Supplier B,Paracetamol,185.0,32.75,6,Kumasi,6058.75
+PUR_0042,2024-02-11,Supplier A,Ibuprofen,462.0,23.58,9,Tamale,10893.96
+PUR_0043,2024-02-12,Supplier C,Amoxicillin,188.0,35.46,8,Accra,6666.48
+PUR_0044,2024-02-13,Supplier B,Amoxicillin,278.0,10.27,9,Kumasi,2855.06
+PUR_0045,2024-02-14,Supplier C,Insulin,323.0,12.68,13,Kumasi,4095.64
+PUR_0046,2024-02-15,Supplier C,Ibuprofen,488.0,34.91,10,Takoradi,17036.08
+PUR_0047,2024-02-16,Supplier A,Amoxicillin,99.0,61.71,8,Accra,6109.29
+PUR_0048,2024-02-17,Supplier A,Vitamin C,447.00000000000006,72.32,3,Accra,32327.04
+PUR_0049,2024-02-18,Supplier B,Ibuprofen,167.0,54.19,8,Accra,9049.73
+PUR_0050,2024-02-19,Supplier B,Amoxicillin,251.0,11.1,6,Accra,2786.1
+PUR_0051,2024-02-20,Supplier B,Insulin,442.0,54.75,13,Takoradi,24199.5
+PUR_0052,2024-02-21,Supplier C,Paracetamol,444.0,51.93,6,Tamale,23056.92
+PUR_0053,2024-02-22,Supplier A,Paracetamol,240.0,65.04,6,Accra,15609.6
+PUR_0054,2024-02-23,Supplier A,Vitamin C,413.0,66.54,3,Takoradi,27481.02
+PUR_0055,2024-02-24,Supplier A,Ibuprofen,372.0,69.85,10,Tamale,25984.2
+PUR_0056,2024-02-25,Supplier B,Insulin,230.0,34.89,1,Tamale,8024.7
+PUR_0057,2024-02-26,Supplier A,Amoxicillin,472.0,56.74,12,Takoradi,26781.28
+PUR_0058,2024-02-27,Supplier A,Amoxicillin,127.0,23.66,4,Accra,3004.82
+PUR_0059,2024-02-28,Supplier A,Paracetamol,489.0,79.95,10,Tamale,39095.55
+PUR_0060,2024-02-29,Supplier B,Insulin,461.0,16.5,12,Accra,7606.5
+PUR_0061,2024-03-01,Supplier A,Vitamin C,124.0,3.78,6,Accra,468.72
+PUR_0062,2024-03-02,Supplier B,Paracetamol,344.0,14.46,11,Kumasi,4974.240000000001
+PUR_0063,2024-03-03,Supplier A,Paracetamol,330.0,62.74,12,Accra,20704.2
+PUR_0064,2024-03-04,Supplier A,Vitamin C,70.0,37.4,10,Kumasi,2618.0
+PUR_0065,2024-03-05,Supplier A,Ibuprofen,443.0,37.46,2,Tamale,16594.78
+PUR_0066,2024-03-06,Supplier B,Amoxicillin,220.0,76.54,7,Takoradi,16838.8
+PUR_0067,2024-03-07,Supplier B,Ibuprofen,64.0,73.81,7,Kumasi,4723.84
+PUR_0068,2024-03-08,Supplier A,Insulin,260.0,26.96,11,Takoradi,7009.6
+PUR_0069,2024-03-09,Supplier C,Cough Syrup,97.0,19.1,4,Tamale,1852.7
+PUR_0070,2024-03-10,Supplier B,Cough Syrup,135.0,68.33,4,Accra,9224.55
+PUR_0071,2024-03-11,Supplier B,Cough Syrup,198.0,72.76,1,Tamale,14406.48
+PUR_0072,2024-03-12,Supplier A,Vitamin C,237.0,44.7,13,Takoradi,10593.9
+PUR_0073,2024-03-13,Supplier C,Paracetamol,421.0,51.47,2,Tamale,21668.87
+PUR_0074,2024-03-14,Supplier A,Ibuprofen,355.0,22.78,9,Accra,8086.900000000001
+PUR_0075,2024-03-15,Supplier B,Amoxicillin,200.0,64.66,10,Tamale,12932.0
+PUR_0076,2024-03-16,Supplier B,Cough Syrup,190.00000000000003,51.67,8,Accra,9817.300000000001
+PUR_0077,2024-03-17,Supplier A,Ibuprofen,118.0,41.77,8,Kumasi,4928.860000000001
+PUR_0078,2024-03-18,Supplier A,Cough Syrup,309.0,7.63,9,Takoradi,2357.67
+PUR_0079,2024-03-19,Supplier C,Cough Syrup,383.0,73.53,7,Accra,28161.99
+PUR_0080,2024-03-20,Supplier C,Amoxicillin,58.0,50.39,13,Accra,2922.62
+PUR_0081,2024-03-21,Supplier B,Insulin,170.0,17.84,9,Tamale,3032.8
+PUR_0082,2024-03-22,Supplier C,Insulin,420.0,49.69,10,Kumasi,20869.8
+PUR_0083,2024-03-23,Supplier C,Insulin,468.0,55.16,12,Accra,25814.88
+PUR_0084,2024-03-24,Supplier B,Vitamin C,150.0,43.48,2,Kumasi,6521.999999999999
+PUR_0085,2024-03-25,Supplier B,Paracetamol,198.0,58.29,6,Kumasi,11541.42
+PUR_0086,2024-03-26,Supplier B,Vitamin C,491.0,47.77,3,Tamale,23455.07
+PUR_0087,2024-03-27,Supplier B,Ibuprofen,195.0,75.98,11,Accra,14816.1
+PUR_0088,2024-03-28,Supplier A,Vitamin C,402.0,7.13,6,Tamale,2866.26
+PUR_0089,2024-03-29,Supplier B,Ibuprofen,292.0,11.18,3,Takoradi,3264.56
+PUR_0090,2024-03-30,Supplier B,Ibuprofen,290.0,16.37,8,Takoradi,4747.3
+PUR_0091,2024-03-31,Supplier B,Paracetamol,386.0,56.14,11,Accra,21670.04
+PUR_0092,2024-04-01,Supplier C,Amoxicillin,92.0,52.71,13,Kumasi,4849.32
+PUR_0093,2024-04-02,Supplier B,Paracetamol,144.0,71.69,4,Accra,10323.36
+PUR_0094,2024-04-03,Supplier A,Insulin,275.0,59.43,12,Accra,16343.25
+PUR_0095,2024-04-04,Supplier A,Insulin,55.0,42.14,10,Takoradi,2317.7
+PUR_0096,2024-04-05,Supplier B,Vitamin C,263.0,79.37,6,Takoradi,20874.31
+PUR_0097,2024-04-06,Supplier A,Ibuprofen,255.0,23.49,9,Kumasi,5989.95
+PUR_0098,2024-04-07,Supplier C,Cough Syrup,116.0,67.16,2,Kumasi,7790.559999999999
+PUR_0099,2024-04-08,Supplier B,Cough Syrup,445.0,35.86,2,Accra,15957.7
+PUR_0100,2024-04-09,Supplier A,Ibuprofen,149.0,52.95,7,Tamale,7889.55
+PUR_0101,2024-04-10,Supplier A,Paracetamol,61.0,59.0,2,Accra,3599.0
+PUR_0102,2024-04-11,Supplier A,Amoxicillin,286.0,51.8,2,Kumasi,14814.8
+PUR_0103,2024-04-12,Supplier A,Paracetamol,371.0,13.82,4,Tamale,5127.22
+PUR_0104,2024-04-13,Supplier B,Ibuprofen,307.0,37.11,9,Takoradi,11392.77
+PUR_0105,2024-04-14,Supplier A,Ibuprofen,448.0,46.23,8,Kumasi,20711.04
+PUR_0106,2024-04-15,Supplier A,Amoxicillin,456.0,68.38,2,Kumasi,31181.28
+PUR_0107,2024-04-16,Supplier A,Vitamin C,462.0,37.16,8,Tamale,17167.92
+PUR_0108,2024-04-17,Supplier A,Vitamin C,386.0,73.74,4,Kumasi,28463.64
+PUR_0109,2024-04-18,Supplier B,Amoxicillin,184.0,36.91,2,Kumasi,6791.44
+PUR_0110,2024-04-19,Supplier A,Vitamin C,271.0,45.26,11,Kumasi,12265.46
+PUR_0111,2024-04-20,Supplier B,Cough Syrup,205.0,64.31,10,Kumasi,13183.55
+PUR_0112,2024-04-21,Supplier C,Vitamin C,191.0,47.9,7,Kumasi,9148.9
+PUR_0113,2024-04-22,Supplier B,Vitamin C,477.0,76.94,6,Kumasi,36700.38
+PUR_0114,2024-04-23,Supplier B,Vitamin C,207.0,53.85,10,Kumasi,11146.95
+PUR_0115,2024-04-24,Supplier A,Cough Syrup,465.0,43.25,5,Kumasi,20111.25
+PUR_0116,2024-04-25,Supplier C,Vitamin C,375.0,4.82,11,Takoradi,1807.5
+PUR_0117,2024-04-26,Supplier B,Insulin,420.0,34.86,1,Kumasi,14641.2
+PUR_0118,2024-04-27,Supplier A,Cough Syrup,393.0,26.04,2,Takoradi,10233.72
+PUR_0119,2024-04-28,Supplier A,Amoxicillin,311.0,60.6,8,Takoradi,18846.6
+PUR_0120,2024-04-29,Supplier B,Paracetamol,332.0,19.04,1,Accra,6321.28
+PUR_0121,2024-04-30,Supplier A,Amoxicillin,387.0,18.8,3,Accra,7275.6
+PUR_0122,2024-05-01,Supplier B,Paracetamol,393.0,17.59,2,Takoradi,6912.87
+PUR_0123,2024-05-02,Supplier B,Amoxicillin,278.0,12.67,5,Takoradi,3522.26
+PUR_0124,2024-05-03,Supplier B,Insulin,425.0,26.95,4,Kumasi,11453.75
+PUR_0125,2024-05-04,Supplier C,Paracetamol,329.0,71.22,13,Accra,23431.38
+PUR_0126,2024-05-05,Supplier B,Paracetamol,407.0,62.67,7,Tamale,25506.69
+PUR_0127,2024-05-06,Supplier A,Ibuprofen,339.0,59.61,5,Accra,20207.79
+PUR_0128,2024-05-07,Supplier C,Paracetamol,217.0,64.39,8,Takoradi,13972.63
+PUR_0129,2024-05-08,Supplier A,Paracetamol,96.0,23.75,4,Takoradi,2280.0
+PUR_0130,2024-05-09,Supplier C,Ibuprofen,252.0,71.33,12,Kumasi,17975.16
+PUR_0131,2024-05-10,Supplier C,Vitamin C,263.0,13.57,6,Kumasi,3568.91
+PUR_0132,2024-05-11,Supplier C,Vitamin C,295.0,28.9,4,Accra,8525.5
+PUR_0133,2024-05-12,Supplier C,Ibuprofen,73.0,48.18,2,Kumasi,3517.14
+PUR_0134,2024-05-13,Supplier A,Cough Syrup,370.0,10.92,1,Tamale,4040.4
+PUR_0135,2024-05-14,Supplier B,Paracetamol,323.0,59.22,1,Tamale,19128.06
+PUR_0136,2024-05-15,Supplier A,Paracetamol,93.0,32.82,8,Kumasi,3052.26
+PUR_0137,2024-05-16,Supplier B,Ibuprofen,381.0,63.4,4,Tamale,24155.4
+PUR_0138,2024-05-17,Supplier A,Ibuprofen,362.0,40.95,5,Tamale,14823.9
+PUR_0139,2024-05-18,Supplier C,Cough Syrup,412.0,16.93,11,Accra,6975.16
+PUR_0140,2024-05-19,Supplier C,Insulin,205.0,59.58,8,Tamale,12213.9
+PUR_0141,2024-05-20,Supplier B,Vitamin C,429.0,22.42,12,Takoradi,9618.18
+PUR_0142,2024-05-21,Supplier B,Amoxicillin,248.0,40.79,7,Takoradi,10115.92
+PUR_0143,2024-05-22,Supplier A,Insulin,456.0,8.82,13,Accra,4021.92
+PUR_0144,2024-05-23,Supplier B,Vitamin C,211.0,50.58,8,Kumasi,10672.38
+PUR_0145,2024-05-24,Supplier A,Paracetamol,444.0,54.27,13,Accra,24095.88
+PUR_0146,2024-05-25,Supplier B,Insulin,283.0,32.16,8,Kumasi,9101.279999999999
+PUR_0147,2024-05-26,Supplier B,Ibuprofen,212.0,76.49,6,Kumasi,16215.88
+PUR_0148,2024-05-27,Supplier B,Cough Syrup,165.0,70.31,10,Kumasi,11601.15
+PUR_0149,2024-05-28,Supplier C,Vitamin C,142.0,57.51,2,Kumasi,8166.42
+PUR_0150,2024-05-29,Supplier C,Cough Syrup,91.0,57.95,6,Kumasi,5273.45
+PUR_0151,2024-05-30,Supplier A,Vitamin C,333.0,22.43,1,Accra,7469.19
+PUR_0152,2024-05-31,Supplier B,Insulin,428.0,53.57,1,Kumasi,22927.96
+PUR_0153,2024-06-01,Supplier A,Paracetamol,259.0,18.26,11,Tamale,4729.34
+PUR_0154,2024-06-02,Supplier B,Amoxicillin,255.0,14.09,3,Tamale,3592.95
+PUR_0155,2024-06-03,Supplier C,Cough Syrup,269.0,79.96,3,Kumasi,21509.24
+PUR_0156,2024-06-04,Supplier C,Cough Syrup,329.0,50.92,11,Tamale,16752.68
+PUR_0157,2024-06-05,Supplier B,Amoxicillin,185.0,36.19,13,Takoradi,6695.15
+PUR_0158,2024-06-06,Supplier B,Cough Syrup,155.0,25.19,5,Accra,3904.45
+PUR_0159,2024-06-07,Supplier C,Cough Syrup,167.0,49.5,1,Accra,8266.5
+PUR_0160,2024-06-08,Supplier C,Vitamin C,286.0,6.82,10,Kumasi,1950.52
+PUR_0161,2024-06-09,Supplier A,Vitamin C,358.0,10.29,6,Kumasi,3683.82
+PUR_0162,2024-06-10,Supplier C,Amoxicillin,437.0,5.53,7,Takoradi,2416.61
+PUR_0163,2024-06-11,Supplier B,Paracetamol,149.0,41.44,10,Kumasi,6174.559999999999
+PUR_0164,2024-06-12,Supplier A,Insulin,310.0,49.25,12,Tamale,15267.5
+PUR_0165,2024-06-13,Supplier B,Insulin,354.0,7.81,13,Takoradi,2764.74
+PUR_0166,2024-06-14,Supplier A,Cough Syrup,403.0,58.53,11,Tamale,23587.59
+PUR_0167,2024-06-15,Supplier B,Paracetamol,335.0,20.74,3,Accra,6947.9
+PUR_0168,2024-06-16,Supplier C,Amoxicillin,377.0,55.76,4,Tamale,21021.52
+PUR_0169,2024-06-17,Supplier B,Amoxicillin,152.0,78.61,10,Accra,11948.72
+PUR_0170,2024-06-18,Supplier A,Vitamin C,112.0,56.22,11,Tamale,6296.639999999999
+PUR_0171,2024-06-19,Supplier B,Cough Syrup,224.0,71.01,10,Accra,15906.24
+PUR_0172,2024-06-20,Supplier A,Ibuprofen,331.0,76.01,12,Kumasi,25159.31
+PUR_0173,2024-06-21,Supplier B,Amoxicillin,490.0,40.48,10,Tamale,19835.2
+PUR_0174,2024-06-22,Supplier C,Cough Syrup,342.0,57.08,10,Accra,19521.36
+PUR_0175,2024-06-23,Supplier C,Paracetamol,275.0,68.6,10,Tamale,18865.0
+PUR_0176,2024-06-24,Supplier B,Vitamin C,56.0,30.46,3,Takoradi,1705.76
+PUR_0177,2024-06-25,Supplier B,Insulin,176.0,23.13,1,Kumasi,4070.88
+PUR_0178,2024-06-26,Supplier B,Paracetamol,473.0,75.89,8,Accra,35895.97
+PUR_0179,2024-06-27,Supplier A,Amoxicillin,141.0,58.93,13,Takoradi,8309.13
+PUR_0180,2024-06-28,Supplier B,Amoxicillin,472.0,19.92,10,Tamale,9402.240000000002
+PUR_0181,2024-06-29,Supplier B,Paracetamol,239.0,37.58,10,Takoradi,8981.619999999999
+PUR_0182,2024-06-30,Supplier A,Amoxicillin,408.0,64.33,2,Tamale,26246.64
+PUR_0183,2024-07-01,Supplier C,Cough Syrup,102.0,45.12,1,Kumasi,4602.24
+PUR_0184,2024-07-02,Supplier B,Amoxicillin,291.0,53.05,8,Takoradi,15437.55
+PUR_0185,2024-07-03,Supplier B,Vitamin C,181.0,61.04,7,Kumasi,11048.24
+PUR_0186,2024-07-04,Supplier C,Cough Syrup,413.0,50.89,7,Accra,21017.57
+PUR_0187,2024-07-05,Supplier C,Ibuprofen,161.0,44.59,4,Tamale,7178.990000000001
+PUR_0188,2024-07-06,Supplier A,Amoxicillin,458.0,60.72,11,Tamale,27809.76
+PUR_0189,2024-07-07,Supplier B,Amoxicillin,56.0,59.02,9,Kumasi,3305.12
+PUR_0190,2024-07-08,Supplier B,Vitamin C,279.0,51.5,6,Kumasi,14368.5
+PUR_0191,2024-07-09,Supplier A,Vitamin C,205.0,30.7,2,Accra,6293.5
+PUR_0192,2024-07-10,Supplier C,Insulin,246.0,34.25,1,Takoradi,8425.5
+PUR_0193,2024-07-11,Supplier A,Paracetamol,372.0,77.72,1,Tamale,28911.84
+PUR_0194,2024-07-12,Supplier C,Paracetamol,413.0,11.65,9,Tamale,4811.45
+PUR_0195,2024-07-13,Supplier A,Paracetamol,272.0,23.67,4,Accra,6438.240000000001
+PUR_0196,2024-07-14,Supplier C,Vitamin C,416.0,40.91,5,Accra,17018.56
+PUR_0197,2024-07-15,Supplier A,Paracetamol,299.0,67.43,3,Kumasi,20161.57
+PUR_0198,2024-07-16,Supplier C,Paracetamol,453.0,15.6,4,Kumasi,7066.8
+PUR_0199,2024-07-17,Supplier C,Ibuprofen,132.0,24.33,12,Takoradi,3211.56
+PUR_0200,2024-07-18,Supplier C,Paracetamol,289.0,8.07,8,Accra,2332.23
+PUR_0201,2024-07-19,Supplier C,Amoxicillin,429.0,57.36,13,Takoradi,24607.44
+PUR_0202,2024-07-20,Supplier C,Insulin,444.0,21.34,4,Accra,9474.96
+PUR_0203,2024-07-21,Supplier B,Vitamin C,409.0,32.93,9,Tamale,13468.37
+PUR_0204,2024-07-22,Supplier C,Cough Syrup,372.0,37.17,9,Accra,13827.24
+PUR_0205,2024-07-23,Supplier B,Insulin,312.00000000000006,71.63,6,Accra,22348.56
+PUR_0206,2024-07-24,Supplier C,Ibuprofen,456.0,34.67,2,Tamale,15809.52
+PUR_0207,2024-07-25,Supplier B,Vitamin C,238.0,14.18,12,Accra,3374.84
+PUR_0208,2024-07-26,Supplier B,Vitamin C,415.0,43.37,10,Takoradi,17998.55
+PUR_0209,2024-07-27,Supplier A,Amoxicillin,339.0,77.15,11,Kumasi,26153.85
+PUR_0210,2024-07-28,Supplier C,Insulin,411.0,49.79,7,Kumasi,20463.69
+PUR_0211,2024-07-29,Supplier A,Insulin,452.0,78.72,9,Takoradi,35581.44
+PUR_0212,2024-07-30,Supplier A,Paracetamol,107.0,67.77,6,Tamale,7251.389999999999
+PUR_0213,2024-07-31,Supplier C,Amoxicillin,58.00000000000001,5.77,3,Accra,334.66
+PUR_0214,2024-08-01,Supplier A,Paracetamol,353.0,53.7,7,Takoradi,18956.1
+PUR_0215,2024-08-02,Supplier C,Paracetamol,164.0,25.08,5,Kumasi,4113.12
+PUR_0216,2024-08-03,Supplier A,Vitamin C,259.0,46.09,1,Kumasi,11937.31
+PUR_0217,2024-08-04,Supplier C,Insulin,90.0,24.51,3,Takoradi,2205.9
+PUR_0218,2024-08-05,Supplier C,Paracetamol,353.0,29.86,5,Kumasi,10540.58
+PUR_0219,2024-08-06,Supplier C,Ibuprofen,222.0,74.08,7,Takoradi,16445.76
+PUR_0220,2024-08-07,Supplier B,Ibuprofen,283.0,18.91,3,Kumasi,5351.53
+PUR_0221,2024-08-08,Supplier A,Insulin,330.0,70.31,6,Takoradi,23202.3
+PUR_0222,2024-08-09,Supplier B,Ibuprofen,421.0,5.35,5,Accra,2252.35
+PUR_0223,2024-08-10,Supplier A,Vitamin C,127.0,10.0,13,Accra,1270.0
+PUR_0224,2024-08-11,Supplier A,Amoxicillin,157.0,68.81,1,Accra,10803.17
+PUR_0225,2024-08-12,Supplier A,Cough Syrup,330.0,51.55,10,Accra,17011.5
+PUR_0226,2024-08-13,Supplier B,Paracetamol,452.0,60.54,6,Kumasi,27364.08
+PUR_0227,2024-08-14,Supplier A,Cough Syrup,88.0,19.13,8,Tamale,1683.44
+PUR_0228,2024-08-15,Supplier B,Amoxicillin,168.0,44.36,13,Takoradi,7452.48
+PUR_0229,2024-08-16,Supplier C,Amoxicillin,384.0,59.77,13,Tamale,22951.68
+PUR_0230,2024-08-17,Supplier A,Vitamin C,385.0,51.3,1,Kumasi,19750.5
+PUR_0231,2024-08-18,Supplier A,Ibuprofen,76.0,39.32,2,Kumasi,2988.32
+PUR_0232,2024-08-19,Supplier C,Ibuprofen,153.0,76.9,4,Tamale,11765.7
+PUR_0233,2024-08-20,Supplier C,Amoxicillin,123.0,55.06,12,Tamale,6772.38
+PUR_0234,2024-08-21,Supplier A,Vitamin C,240.0,72.9,2,Kumasi,17496.0
+PUR_0235,2024-08-22,Supplier C,Vitamin C,373.0,59.19,11,Kumasi,22077.87
+PUR_0236,2024-08-23,Supplier B,Insulin,196.0,59.63,9,Takoradi,11687.48
+PUR_0237,2024-08-24,Supplier B,Paracetamol,304.0,9.16,10,Accra,2784.64
+PUR_0238,2024-08-25,Supplier A,Ibuprofen,333.0,30.68,8,Accra,10216.44
+PUR_0239,2024-08-26,Supplier B,Amoxicillin,262.0,69.09,8,Takoradi,18101.58
+PUR_0240,2024-08-27,Supplier B,Insulin,172.0,20.91,4,Tamale,3596.52
+PUR_0241,2024-08-28,Supplier A,Cough Syrup,255.0,11.89,5,Kumasi,3031.95
+PUR_0242,2024-08-29,Supplier C,Ibuprofen,466.0,28.11,4,Tamale,13099.26
+PUR_0243,2024-08-30,Supplier A,Paracetamol,289.0,19.97,13,Accra,5771.33
+PUR_0244,2024-08-31,Supplier B,Vitamin C,443.0,74.25,9,Accra,32892.75
+PUR_0245,2024-09-01,Supplier A,Amoxicillin,388.0,69.83,13,Tamale,27094.04
+PUR_0246,2024-09-02,Supplier A,Ibuprofen,335.0,41.48,2,Accra,13895.8
+PUR_0247,2024-09-03,Supplier B,Cough Syrup,71.0,7.72,13,Kumasi,548.12
+PUR_0248,2024-09-04,Supplier B,Paracetamol,308.0,58.02,11,Takoradi,17870.16
+PUR_0249,2024-09-05,Supplier A,Paracetamol,406.0,51.0,8,Tamale,20706.0
+PUR_0250,2024-09-06,Supplier B,Insulin,154.0,77.73,2,Kumasi,11970.42
+PUR_0251,2024-09-07,Supplier B,Ibuprofen,481.0,46.04,1,Kumasi,22145.24
+PUR_0252,2024-09-08,Supplier B,Cough Syrup,307.0,28.9,10,Accra,8872.3
+PUR_0253,2024-09-09,Supplier B,Paracetamol,253.0,42.96,3,Kumasi,10868.88
+PUR_0254,2024-09-10,Supplier B,Amoxicillin,359.0,78.4,9,Tamale,28145.6
+PUR_0255,2024-09-11,Supplier B,Paracetamol,311.0,56.62,12,Kumasi,17608.82
+PUR_0256,2024-09-12,Supplier A,Cough Syrup,156.0,54.74,3,Takoradi,8539.44
+PUR_0257,2024-09-13,Supplier A,Vitamin C,300.0,21.53,9,Kumasi,6459.0
+PUR_0258,2024-09-14,Supplier B,Vitamin C,473.0,60.26,7,Kumasi,28502.98
+PUR_0259,2024-09-15,Supplier A,Insulin,270.0,60.77,13,Takoradi,16407.9
+PUR_0260,2024-09-16,Supplier C,Ibuprofen,428.0,27.43,10,Kumasi,11740.04
+PUR_0261,2024-09-17,Supplier B,Cough Syrup,271.0,40.25,1,Kumasi,10907.75
+PUR_0262,2024-09-18,Supplier A,Insulin,307.0,25.68,10,Accra,7883.76
+PUR_0263,2024-09-19,Supplier B,Paracetamol,250.0,22.92,5,Tamale,5730.0
+PUR_0264,2024-09-20,Supplier B,Paracetamol,416.0,4.99,9,Accra,2075.84
+PUR_0265,2024-09-21,Supplier B,Vitamin C,307.0,24.96,12,Tamale,7662.72
+PUR_0266,2024-09-22,Supplier B,Insulin,398.0,45.66,3,Takoradi,18172.68
+PUR_0267,2024-09-23,Supplier B,Vitamin C,274.0,3.12,9,Takoradi,854.88
+PUR_0268,2024-09-24,Supplier B,Amoxicillin,251.0,24.81,5,Takoradi,6227.309999999999
+PUR_0269,2024-09-25,Supplier B,Vitamin C,275.0,70.87,9,Tamale,19489.25
+PUR_0270,2024-09-26,Supplier C,Amoxicillin,285.0,48.71,10,Tamale,13882.35
+PUR_0271,2024-09-27,Supplier C,Paracetamol,232.0,49.81,6,Tamale,11555.92
+PUR_0272,2024-09-28,Supplier B,Insulin,249.0,34.06,9,Takoradi,8480.94
+PUR_0273,2024-09-29,Supplier B,Amoxicillin,406.0,55.09,7,Tamale,22366.54
+PUR_0274,2024-09-30,Supplier C,Insulin,295.0,17.62,7,Kumasi,5197.900000000001
+PUR_0275,2024-10-01,Supplier A,Insulin,493.0,66.04,8,Accra,32557.72
+PUR_0276,2024-10-02,Supplier C,Amoxicillin,402.0,11.99,7,Takoradi,4819.98
+PUR_0277,2024-10-03,Supplier B,Ibuprofen,160.0,53.51,12,Accra,8561.6
+PUR_0278,2024-10-04,Supplier A,Vitamin C,55.0,29.27,9,Kumasi,1609.85
+PUR_0279,2024-10-05,Supplier A,Amoxicillin,285.0,60.56,11,Tamale,17259.6
+PUR_0280,2024-10-06,Supplier A,Paracetamol,176.0,45.33,9,Accra,7978.08
+PUR_0281,2024-10-07,Supplier A,Insulin,153.0,37.83,6,Kumasi,5787.99
+PUR_0282,2024-10-08,Supplier B,Cough Syrup,286.0,16.05,7,Kumasi,4590.3
+PUR_0283,2024-10-09,Supplier A,Amoxicillin,452.0,52.04,2,Accra,23522.08
+PUR_0284,2024-10-10,Supplier C,Vitamin C,204.0,78.06,9,Takoradi,15924.24
+PUR_0285,2024-10-11,Supplier C,Insulin,306.0,66.57,12,Accra,20370.42
+PUR_0286,2024-10-12,Supplier A,Ibuprofen,284.0,7.62,13,Takoradi,2164.08
+PUR_0287,2024-10-13,Supplier C,Paracetamol,338.0,31.97,1,Tamale,10805.86
+PUR_0288,2024-10-14,Supplier B,Ibuprofen,89.0,74.27,1,Takoradi,6610.03
+PUR_0289,2024-10-15,Supplier A,Cough Syrup,337.0,41.73,3,Tamale,14063.01
+PUR_0290,2024-10-16,Supplier A,Amoxicillin,246.0,53.98,12,Accra,13279.08
+PUR_0291,2024-10-17,Supplier B,Insulin,322.0,73.27,6,Tamale,23592.94
+PUR_0292,2024-10-18,Supplier C,Amoxicillin,431.0,70.28,5,Kumasi,30290.68
+PUR_0293,2024-10-19,Supplier B,Vitamin C,313.0,41.64,2,Tamale,13033.32
+PUR_0294,2024-10-20,Supplier B,Amoxicillin,106.0,36.7,9,Takoradi,3890.2
+PUR_0295,2024-10-21,Supplier C,Paracetamol,347.0,29.16,13,Takoradi,10118.52
+PUR_0296,2024-10-22,Supplier B,Cough Syrup,147.0,58.36,10,Takoradi,8578.92
+PUR_0297,2024-10-23,Supplier C,Ibuprofen,186.0,25.1,4,Tamale,4668.6
+PUR_0298,2024-10-24,Supplier C,Cough Syrup,425.0,22.24,4,Takoradi,9452.0
+PUR_0299,2024-10-25,Supplier B,Insulin,136.0,30.43,5,Takoradi,4138.48
+PUR_0300,2024-10-26,Supplier C,Amoxicillin,468.0,16.65,8,Kumasi,7792.199999999999

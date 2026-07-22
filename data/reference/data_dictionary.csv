@@ -1,0 +1,46 @@
+Sheet,Column_Name,Description,Data_Type
+Operations,Date,Date of transaction,Date
+Operations,Medicine,Name of medicine,Text
+Operations,Category,Medicine category,Text
+Operations,Region,Location of operation,Text
+Operations,Facility,Type of facility,Text
+Operations,Stock,Current stock level,Numeric
+Operations,Units_Sold,Units sold per day,Numeric
+Operations,Reorder_Level,Minimum stock threshold,Numeric
+Operations,Unit_Price,Selling price per unit,Numeric
+Operations,Supplier,Supplier name,Text
+Operations,Delay_Days,Supplier delivery delay,Numeric
+Operations,Days_To_Expiry,Days before expiry,Numeric
+Operations,Revenue,Total sales revenue,Numeric
+Operations,Stockout_Risk,Stockout risk level,Text
+Operations,Expiry_Risk,Expiry risk level,Text
+HR,Employee_ID,Unique employee identifier,Text
+HR,Employee_Name,Employee full name,Text
+HR,Job_Title,Employee role,Text
+HR,Department,Department name,Text
+HR,Region,Work location,Text
+HR,Experience_Years,Years of experience,Numeric
+HR,Salary_GHS,Base salary,Numeric
+HR,Bonus_Rate,Bonus percentage,Numeric
+HR,Overtime_Hours,Overtime worked,Numeric
+HR,Performance_Score,Performance rating,Numeric
+HR,Patients_Per_Day,Patients handled daily,Numeric
+HR,Prescriptions_Per_Day,Prescriptions processed daily,Numeric
+HR,Sales_Contribution_GHS,Revenue contribution,Numeric
+HR,Bonus_Amount,Calculated bonus,Numeric
+HR,Total_Pay,Total compensation,Numeric
+Expenses,Date,Expense date,Date
+Expenses,Region,Location,Text
+Expenses,Department,Department incurring cost,Text
+Expenses,Expense_Category,Type of expense,Text
+Expenses,Expense_Type,Fixed or Variable,Text
+Expenses,Amount_GHS,Expense amount,Numeric
+Expenses,Approved_By,Approving manager,Text
+Purchasing,Date,Purchase date,Date
+Purchasing,Supplier,Supplier name,Text
+Purchasing,Medicine,Medicine purchased,Text
+Purchasing,Quantity_Purchased,Units purchased,Numeric
+Purchasing,Purchase_Price_Per_Unit,Cost per unit,Numeric
+Purchasing,Total_Purchase_Cost,Total purchase cost,Numeric
+Purchasing,Delivery_Days,Delivery duration,Numeric
+Purchasing,Region,Delivery location,Text

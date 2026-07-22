@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Python (if you add analysis notebooks/scripts later)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw source workbook (large binary — keep out of git history, store elsewhere if needed)
+*.xlsb
