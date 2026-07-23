@@ -48,7 +48,7 @@ med-pharmacy-2025-analytics/
 | **7. Data dictionary & model** | Column-level definitions and dimension tables (medicine, region, supplier, job title, department) | `docs/01_data_dictionary.md` |
 | **8. KPI catalog** | 24 business KPIs across Operations, HR, Expenses, Purchasing, Sales, Stock, Regional, and Financial areas | `docs/04_kpi_catalog.md` |
 | **9. DAX measures** | Every KPI implemented as a DAX measure, with notes on assumptions and known column-name gaps to confirm before production use | `docs/05_dax_measures.md` |
-| **10. Entity-relationship diagram** | Table relationships reconstructed from the shipped `.pbix`'s model diagram and report field usage | `docs/07_erd.md` |
+| **10. Entity-relationship diagram** | Tables, columns, and all 12 relationships extracted directly from the `.pbix` data model (star schema, `CITIES`/`MED`/`SUPP`/`DEPT`/`CAT` as dimensions) | `docs/07_erd.md` |
 | **11. Dashboard** | The 6-page Power BI dashboard itself (`KYEI_s_Project.pbix`), page-by-page breakdown, and alert thresholds | `docs/06_dashboard.md`, `dashboard/KYEI_s_Project.pbix` |
 
 ## Data quality notes carried forward
